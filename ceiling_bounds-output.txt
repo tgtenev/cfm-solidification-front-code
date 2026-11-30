@@ -1,0 +1,46 @@
+1. Table 2's sharp ceilings, the Lyman-alpha measurement as a point
+   no ceiling: chi2 = 1399.80 at Omega_m = 0.3044
+   E_max = 3.2: chi2 = 1432.28 at Omega_m = 0.2813 (+32.48); the rate reaches the ceiling at z = 2.23
+   E_max = 3.0: chi2 = 1521.24 at Omega_m = 0.2557 (+121.44); the rate reaches the ceiling at z = 2.18
+
+2. The one-sided 95 percent bounds (Delta chi2 = 2.71)
+   sharp ceiling, Lyman-alpha as a point (no ceiling: chi2 = 1399.80, Omega_m = 0.3044)
+      E_max         3.00   3.20   3.40   3.50   3.60   3.70   3.80   3.90   4.00   4.20   4.50   5.00   6.00
+      Delta chi2 +121.44 +32.48  +0.20  -0.00  +0.00  +0.00  +0.00  +0.00  +0.00  +0.00  +0.00  +0.00  +0.00
+      bound from the fit without a ceiling: E_max > 3.36
+      Omega_m at the bound: 0.301
+   sharp ceiling, Lyman-alpha over a Gaussian of width 0.25 (no ceiling: chi2 = 1399.80, Omega_m = 0.3044)
+      E_max         3.00   3.20   3.40   3.50   3.60   3.70   3.80   3.90   4.00   4.20   4.50   5.00   6.00
+      Delta chi2 +156.94 +60.88 +15.46  +5.63  +1.10  -0.44  -0.69  -0.53  -0.34  -0.10  -0.01  -0.00  -0.00
+      bound from the fit without a ceiling: E_max > 3.55
+      the profile dips to Delta chi2 = -0.69 at E_max = 3.8 (Omega_m = 0.310); measured from that minimum the bound is E_max > 3.57
+      Omega_m at the bound: 0.313
+   sharp ceiling, Lyman-alpha over a Gaussian of width 0.30 (no ceiling: chi2 = 1399.80, Omega_m = 0.3044)
+      E_max         3.00   3.20   3.40   3.50   3.60   3.70   3.80   3.90   4.00   4.20   4.50   5.00   6.00
+      Delta chi2 +174.30 +73.31 +22.61 +10.27  +3.61  +0.58  -0.50  -0.69  -0.58  -0.26  -0.05  -0.00  -0.00
+      bound from the fit without a ceiling: E_max > 3.62
+      the profile dips to Delta chi2 = -0.69 at E_max = 3.9 (Omega_m = 0.310); measured from that minimum the bound is E_max > 3.64
+      Omega_m at the bound: 0.314
+   sharp ceiling, Lyman-alpha over a Gaussian of width 0.40 (no ceiling: chi2 = 1399.80, Omega_m = 0.3044)
+      E_max         3.00   3.20   3.40   3.50   3.60   3.70   3.80   3.90   4.00   4.20   4.50   5.00   6.00
+      Delta chi2 +220.43+105.94 +42.46 +24.37 +12.75  +5.84  +2.08  +0.26  -0.49  -0.65  -0.29  -0.04  -0.00
+      bound from the fit without a ceiling: E_max > 3.78
+      the profile dips to Delta chi2 = -0.69 at E_max = 4.1 (Omega_m = 0.310); measured from that minimum the bound is E_max > 3.80
+      Omega_m at the bound: 0.316
+   smooth ceiling, Lyman-alpha as a point (no ceiling: chi2 = 1399.80, Omega_m = 0.3044)
+      E_max         7.00   7.50   8.00   8.50   9.00   9.50  10.00  11.00  12.00  13.00  14.00  15.00  20.00  30.00
+      Delta chi2  +10.58  +6.22  +3.40  +1.56  +0.34  -0.47  -1.00  -1.58  -1.79  -1.83  -1.78  -1.69  -1.17  -0.59
+      bound from the fit without a ceiling: E_max > 8.16
+      the profile dips to Delta chi2 = -1.83 at E_max = 12.8 (Omega_m = 0.320); measured from that minimum the bound is E_max > 8.75
+      Omega_m at the bound: 0.345
+   smooth ceiling, Lyman-alpha over a Gaussian of width 0.30 (no ceiling: chi2 = 1399.80, Omega_m = 0.3044)
+      E_max         7.00   7.50   8.00   8.50   9.00   9.50  10.00  11.00  12.00  13.00  14.00  15.00  20.00  30.00
+      Delta chi2  +11.92  +7.17  +4.10  +2.08  +0.73  -0.18  -0.79  -1.45  -1.72  -1.79  -1.76  -1.68  -1.19  -0.60
+      bound from the fit without a ceiling: E_max > 8.32
+      the profile dips to Delta chi2 = -1.79 at E_max = 13.1 (Omega_m = 0.320); measured from that minimum the bound is E_max > 8.91
+      Omega_m at the bound: 0.344
+
+3. How far the smooth form lowers the rate below Equation 14 at the same Omega_m = 0.304
+   E_max =  6.0 (Omega_f = 0.7173): at z = 0.5, 1, 2.33, 3: -1.17%, -2.82%, -10.66%, -16.55%
+   E_max = 10.0 (Omega_f = 0.7036): at z = 0.5, 1, 2.33, 3: -0.43%, -1.04%, -4.20%, -6.88%
+   E_max = 20.0 (Omega_f = 0.6979): at z = 0.5, 1, 2.33, 3: -0.11%, -0.26%, -1.09%, -1.84%

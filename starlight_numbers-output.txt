@@ -1,0 +1,22 @@
+1. Arrival at xi = 3.9e-14
+   one day of delay per 70.2 Gly; the front crosses Earth's Day-4 cone (3 days) at 211 Gly and the Day-5 cone (4 days) at 281 Gly
+   the whole shell, pi R_c = 1430 Gly at R_c = 31.6 R_H: last flash light 20.4 days after closure
+   a star at 64.9 Gly is made on and seen on Day 4 if it forms within the first 1.81 hours of its local Day 4
+   a star at 66.0 Gly is made on and seen on Day 4 if it forms within the first 1.44 hours of its local Day 4
+   a star at 67.3 Gly is made on and seen on Day 4 if it forms within the first 0.99 hours of its local Day 4
+   a fixed proper delay of 3 days at z = 14 arrives stretched to 45 days (6.4 weeks)
+   seen ages t_E/(1+z): z = 1 3000 yr, z = 9 600 yr, z = 0.05 5714 yr
+
+2. The flash's cap, against a 300 K blackbody at Earth
+   rho_0 c^2 = 1.106e+113 J/m^3, critical energy density u_crit = 7.784e-10 J/m^3, a T^4(300 K) = 6.128e-06 J/m^3
+   eps* = 3.3e-08: released 4.87e+105 J/m^3 = 6.3e+114 u_crit; f_rad < a T^4 xi / u = 4.9e-125
+   eps* = 1.7e-06: released 2.51e+107 J/m^3 = 3.2e+116 u_crit; f_rad < a T^4 xi / u = 9.5e-127
+
+3. The night sky with every star at its true distance
+   Equation 14: F = 1.23e-07 W/m^2 = 9.0e-11 of the solar constant; matter only (Omega_m = 1): 9.23e-08 W/m^2 = 6.8e-11
+
+4. Pair production by starlight emitted after Day 4 (t_E = 6,000 yr)
+   galaxy at s = 3 million ly, far interaction point: 1 - cos alpha <= 2.00e-03, alpha <= 3.62 deg, threshold against 1 eV light 261 TeV
+   galaxy at s = 1 Gly, interaction point at z = 0.1 (r = 1.41 Gly): threshold 50872 TeV
+   a single galaxy at s = 1 million ly, 10 eV ultraviolet light: threshold 9 TeV
+   1 TeV = 1.60e-07 J; 1 eV = 1.60e-19 J

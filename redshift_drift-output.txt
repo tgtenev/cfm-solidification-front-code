@@ -1,0 +1,5 @@
+Velocity drift over 20 years at z = 5
+H0 = 67.4 km/s/Mpc:  ceiling 3.6 H0 +16.5 cm/s  ceiling 3.7 H0 +15.8 cm/s  ceiling 3.8 H0 +15.2 cm/s  no ceiling -14.8 cm/s
+H0 = 68.0 km/s/Mpc:  ceiling 3.6 H0 +16.7 cm/s  ceiling 3.7 H0 +16.0 cm/s  ceiling 3.8 H0 +15.3 cm/s  no ceiling -14.9 cm/s
+H0 = 70.0 km/s/Mpc:  ceiling 3.6 H0 +17.2 cm/s  ceiling 3.7 H0 +16.5 cm/s  ceiling 3.8 H0 +15.7 cm/s  no ceiling -15.4 cm/s
+The drift is positive where 1 + z > H_max/H0, that is above z = 2.6 to 2.8 for ceilings of 3.6 to 3.8 H0

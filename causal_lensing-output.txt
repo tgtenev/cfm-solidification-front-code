@@ -1,0 +1,49 @@
+1. A point lens: the ray at impact parameter D, u = position along the ray past closest approach (toward Earth)
+   full integral of the kernel: 2/D; fraction accumulated beyond u0: -u0/(2*sqrt(D**2 + u0**2)) + 1/2
+   field laid with the matter (felt from u0 = -c tau):        f = c_tau/(2*sqrt(D**2 + c_tau**2)) + 1/2
+   field spreading at c (felt from u0 = (D^2 - c^2 tau^2)/(2 c tau)): f = (-D**2 + c_tau**2 + sqrt(D**4 + 2*D**2*c_tau**2 + c_tau**4))/(2*sqrt(D**4 + 2*D**2*c_tau**2 + c_tau**4))
+   limits for D >> c tau: laid 1/2, spreading 1 (c tau / D)^2
+
+2. Point lenses at the seen ages of three lens redshifts, t_E = 6,000 yr, tau = t_E / (1 + z), 1 kpc = 3,261.6 ly
+    z_L    tau (yr)   c tau (kpc)   b (kpc)   laid with the matter   spreading at c
+    0.2      5000      1.533           2        0.804              3.70e-01
+    0.2      5000      1.533           5        0.647              8.59e-02
+    0.2      5000      1.533         200        0.504              5.87e-05
+    0.5      4000      1.226           2        0.761              2.73e-01
+    0.5      4000      1.226           5        0.619              5.67e-02
+    0.5      4000      1.226         200        0.503              3.76e-05
+    1.0      3000      0.920           2        0.709              1.75e-01
+    1.0      3000      0.920           5        0.590              3.27e-02
+    1.0      3000      0.920         200        0.502              2.12e-05
+   With the field laid with the matter, the light feels a lens only from the time the front reaches it, c tau before
+   closest approach; for b >> c tau about half the deflection remains. Spreading at c, a field keeps 3 to 37 percent
+   for galaxies at 2 to 5 kpc and about 1e-4 for clusters at 200 kpc.
+
+3. Extended lenses: cored isothermal sphere, projected density Sigma(R) proportional to 1/sqrt(R^2 + r_c^2), zero
+   beyond R_t. Each element at projected distance D from the ray keeps the fraction f(D) of its deflection, so the
+   retained radial deflection is int dD f(D) J(D) / int dD J(D), with J(D) = int Sigma(|b + D e_theta|) cos(theta) dtheta.
+   check of the quadrature: f = 1 retains 1.000000, f = 1/2 retains 0.500000
+    lens                                    z_L   b (kpc)   laid with the matter   spreading at c
+   galaxy, r_c = 0.1 kpc, R_t = 100 kpc     0.2        2          0.751               3.06e-01
+   galaxy, r_c = 0.1 kpc, R_t = 100 kpc     0.2        5          0.630               9.50e-02
+   galaxy, r_c = 0.1 kpc, R_t = 100 kpc     0.5        2          0.718               2.39e-01
+   galaxy, r_c = 0.1 kpc, R_t = 100 kpc     0.5        5          0.608               6.80e-02
+   galaxy, r_c = 0.1 kpc, R_t = 100 kpc     1.0        2          0.678               1.67e-01
+   galaxy, r_c = 0.1 kpc, R_t = 100 kpc     1.0        5          0.583               4.34e-02
+   cluster, r_c = 20 kpc, R_t = 2000 kpc    0.2      200          0.504               1.78e-04
+   cluster, r_c = 20 kpc, R_t = 2000 kpc    0.5      200          0.503               1.19e-04
+   cluster, r_c = 20 kpc, R_t = 2000 kpc    1.0      200          0.502               7.01e-05
+   The extended lens keeps about what a point lens keeps. Matter within c tau of the ray contributes in full, but the
+   pulls of the matter outside the ray's radius, which cancel in General Relativity, no longer cancel, since the near side is kept
+   more fully than the far side. The deficit of the laid field is 25 to 42 percent for the galaxy at 2 to 5 kpc and
+   50 percent for the cluster at 200 kpc.
+
+4. Structure much wider than c tau: f -> 1/2 for every element, so the deflection, the convergence and the shear
+   are halved and the lensing power is a quarter of GR's, whatever the redshift of the lensing structure.
+   z = 0.2: c tau = 1.53 kpc; f at D = 1 Mpc = 0.5008, at D = 100 Mpc = 0.500008
+   z = 0.5: c tau = 1.23 kpc; f at D = 1 Mpc = 0.5006, at D = 100 Mpc = 0.500006
+   z = 1.0: c tau = 0.92 kpc; f at D = 1 Mpc = 0.5005, at D = 100 Mpc = 0.500005
+   z = 3.0: c tau = 0.46 kpc; f at D = 1 Mpc = 0.5002, at D = 100 Mpc = 0.500002
+   A detection at 40 to 43 sigma measures the amplitude of the background's lensing to about 2.5 percent, against
+   which an amplitude of one quarter is excluded. The deficit is removed only if the geometry the front lays at its
+   edge already holds the field of the matter that it will reach later, a condition on the as-created state.

@@ -1,0 +1,25 @@
+Equation 14 with the curvature term free (Pantheon+ with the full covariance and DESI DR2, shape only)
+   flat (Omega_K = 0):           Omega_m = 0.3044   chi2 =   1399.80
+   check, flat distances at the same Omega_m: chi2 =   1399.80
+   curvature free:               Omega_K = +0.0488, Omega_m = 0.2931   chi2 =   1397.97  (flat - best = 1.82)
+
+   Profile of chi2 in Omega_K (Omega_m refitted):
+   Omega_K     Omega_m    chi2       Delta chi2 from the best   R/R_H = (-1/Omega_K)^(1/2)
+    -0.300     0.3845    1508.55     +110.58                     1.83
+    -0.200     0.3553    1451.20      +53.23                     2.24
+    -0.150     0.3417    1431.00      +33.02                     2.58
+    -0.100     0.3288    1415.94      +17.97                     3.16
+    -0.080     0.3237    1411.28      +13.31                     3.54
+    -0.060     0.3188    1407.36       +9.38                     4.08
+    -0.040     0.3139    1404.15       +6.18                     5.00
+    -0.020     0.3091    1401.64       +3.67                     7.07
+    -0.010     0.3068    1400.63       +2.66                    10.00
+    -0.001     0.3046    1399.87       +1.90                    31.62
+    +0.000     0.3044    1399.80       +1.82                      flat
+    +0.020     0.2997    1398.60       +0.63                      open
+    +0.050     0.2929    1397.97       +0.00                      open
+    +0.100     0.2817    1399.86       +1.89                      open
+
+   Closed-side bounds (Delta chi2 from the best fit):
+   one-sided 95 percent       Omega_K >= -0.0105  so R >=  9.75 R_H  (Omega_m = 0.3069 there)
+   three standard deviations  Omega_K >= -0.0578  so R >=  4.16 R_H  (Omega_m = 0.3183 there)

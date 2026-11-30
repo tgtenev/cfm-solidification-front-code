@@ -1,0 +1,43 @@
+Data: Pantheon+ (zHD > 0.01, calibrators excluded; N = 1580); DESI DR2 BAO (13 measurements); N = 1593 measurements, two nuisances (the supernova offset and c/(H0 r_d)).
+   the 1580 light curves belong to 1466 distinct supernovae; the cut zHD > 0.01 also removes 10 light curves of calibrator hosts
+
+1. Steady expansion, H = H0 (no free shape parameter)
+   Pantheon+ chi2 = 2045.30, DESI chi2 = 14606.34, joint chi2 = 16651.65
+
+2. The matter era, Equation 14, fitted to Pantheon+ and DESI DR2
+   Omega_m = 0.3044 (-0.0078/+0.0080), chi2 = 1399.80 for 1590 degrees of freedom (Pantheon+ 1388.89, DESI 10.90)
+   floor H_dS = sqrt(1 - Omega_m) H0 = 0.8340 H0
+   the floor exceeds the matter term below z = 0.317; the expansion accelerates (d2R/dt2 > 0) below z = 0.660
+   curvature term at R_c = 31.6 R_H: (R_H/R_c)^2 = 1.00e-03 of H0^2 today, a smaller share at higher z
+   steady minus matter era: Pantheon+ 2045.30 -> 1388.89, DESI 14606.34 -> 10.90, joint 16651.65 -> 1399.80
+   baryons: Omega_b ~ 0.05 (Macquart et al. 2020) leaves 1 - 0.05/0.304 = 0.836 of Omega_m non-baryonic
+
+3. Each data set alone, flat LambdaCDM (Equation 14), against the published values
+   Pantheon+ alone: Omega_m = 0.3326, published 0.334 +- 0.018, difference -0.0014
+   DESI DR2 alone:  Omega_m = 0.2975, published 0.2975 +- 0.0086, difference -0.0000
+
+4. The structural alternatives (Table 2)
+   closed matter-only history without a floor (Dennis 2018), E^2 = Omega_m (1+z)^3 + (1 - Omega_m)(1+z)^2, Omega_m >= 1:
+      Omega_m = 1.00: chi2 =   3499.87 (Pantheon+ 2079.68, DESI 1420.18)
+      Omega_m = 1.05: chi2 =   3640.89 (Pantheon+ 2127.64, DESI 1513.24)
+      Omega_m = 1.20: chi2 =   4064.47 (Pantheon+ 2275.91, DESI 1788.56)
+      Omega_m = 1.50: chi2 =   4902.81 (Pantheon+ 2587.95, DESI 2314.86)
+      Omega_m = 2.00: chi2 =   6244.64 (Pantheon+ 3137.00, DESI 3107.64)
+      the best closed history lies at the flat limit, Omega_m = 1
+   evolving floor, Pantheon+ and DESI: w = -0.911 (-0.040/+0.040), Omega_m = 0.2976, chi2 = 1395.02; w = -1 worse by 4.78 (2.19 sigma)
+   evolving floor, DESI alone: w = -0.912 (-0.079/+0.076), Omega_m = 0.2977, chi2 = 9.04; w = -1 worse by 1.23 (1.11 sigma)
+   floor held at Planck's 0.8275 H0 (Omega_m = 0.3152, no free shape parameter): chi2 = 1401.59
+   matter added linearly to the rate, floor at 0.8275 H0: best n = 2.246, chi2 = 1452.25 (+50.65 against the quadrature sum at the same floor)
+   matter added linearly to the rate, floor and n free: floor = 0.690 H0, n = 1.827, chi2 = 1393.91
+
+5. The ruler-free product D_M H/c = (D_M/r_d)/(D_H/r_d), which equals z under steady expansion
+   z = 0.510: data 0.6215 = z x 1.219 (+22%), sigma 0.0171; fit 0.5915 = z x 1.160 (+16%), data - fit = +1.76 sigma
+   z = 0.706: data 0.8918 = z x 1.263 (+26%), sigma 0.0208; fit 0.8734 = z x 1.237 (+24%), data - fit = +0.88 sigma
+   z = 0.934: data 1.2230 = z x 1.309 (+31%), sigma 0.0192; fit 1.2450 = z x 1.333 (+33%), data - fit = -1.15 sigma
+   z = 1.321: data 1.9470 = z x 1.474 (+47%), sigma 0.0451; fit 1.9841 = z x 1.502 (+50%), data - fit = -0.82 sigma
+   z = 1.484: data 2.3806 = z x 1.604 (+60%), sigma 0.1359; fit 2.3356 = z x 1.574 (+57%), data - fit = +0.33 sigma
+   z = 2.330: data 4.5170 = z x 1.939 (+94%), sigma 0.0969; fit 4.5178 = z x 1.939 (+94%), data - fit = -0.01 sigma
+
+6. Steady expansion with a supernova luminosity that changes linearly with redshift, m = M + mu + k z
+   Pantheon+ alone: k = -0.596 mag per unit redshift (distant supernovae brighter), chi2 = 1386.65 against 2045.30 with k = 0 and 1388.89 under the matter era
+   The drift leaves the acoustic distances untouched, and the ruler-free product of part 5 still equals z under steady expansion.

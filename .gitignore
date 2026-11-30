@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# The public data, which are not redistributed, are fetched here by data/fetch_data.py, as data/README.md describes.
+/data/pantheonplus.dat
+/data/pantheonplus_stat_sys.cov
+/data/desi_dr2_mean.txt
+/data/desi_dr2_cov.txt

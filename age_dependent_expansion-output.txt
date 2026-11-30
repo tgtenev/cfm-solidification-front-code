@@ -1,0 +1,6 @@
+Age-dependent expansion, six-knot spline for the redshift law, Pantheon+ and DESI DR2 (shape only)
+   Equation 14 for comparison: chi2 = 1399.80
+   s = 1         chi2 =  1476.63   s = R_sh/R_H = 1.000   knots ln E_eff = [0.1989, 0.4928, 0.6297, 0.9426, 1.2656, 1.5391]
+   s = 1/0.8275  chi2 =  1544.70   s = R_sh/R_H = 1.208   knots ln E_eff = [0.2911, 0.5893, 0.7001, 1.0204, 1.3518, 1.5647]
+   s free        chi2 =  1394.45   s = R_sh/R_H = 0.683   knots ln E_eff = [-0.0602, 0.2331, 0.4312, 0.7265, 1.0368, 1.4146]
+   With s free, the fit matches Equation 14 only if today's local fabric expands at 0.68 of the shell's mature rate, 6,000 years after closure

@@ -1,0 +1,27 @@
+1. Validation: uniform laying, closed Friedmann shell with K = 1e-3 (R_c = 31.6 R_H), both rules
+   shear-free tau = 0.2/H0: z = 0.2351  R = 0.179915 (Friedmann 0.179906)  h = 1.12568 (Friedmann 1.12575)  M/R^3 = 0.28642 (target 0.28642)  identity -5.3e-12
+   shear-free tau = 0.5/H0: z = 0.8340  R = 0.366084 (Friedmann 0.366066)  h = 1.60235 (Friedmann 1.60245)  M/R^3 = 0.93760 (target 0.93760)  identity +4.5e-12
+   shear-free tau = 0.9/H0: z = 6.3128  R = 0.266147 (Friedmann 0.266149)  h = 10.93255 (Friedmann 10.93277)  M/R^3 = 59.44149 (target 59.44149)  identity -1.6e-10
+   round      tau = 0.2/H0: z = 0.2352  R = 0.179914 (Friedmann 0.179914)  h = 1.12576 (Friedmann 1.12575)  M/R^3 = 0.28642 (target 0.28642)  identity +1.1e-16
+   round      tau = 0.5/H0: z = 0.8340  R = 0.366078 (Friedmann 0.366078)  h = 1.60252 (Friedmann 1.60252)  M/R^3 = 0.93772 (target 0.93772)  identity +1.1e-16
+   round      tau = 0.9/H0: z = 6.3165  R = 0.266061 (Friedmann 0.266061)  h = 10.94101 (Friedmann 10.94101)  M/R^3 = 59.53166 (target 59.53166)  identity +5.6e-16
+
+2. Backward from closure toward the nucleation pole, the laid density capped, the rate not bounded
+   rule        K        E_cap  p     end            bulk time before closure (Gyr)
+   shear-free  1.0e-03     35   inf  rate diverged      13.87
+   shear-free  1.0e-03     35     4  rate diverged      13.88
+   shear-free  1.0e-03    135   inf  rate diverged      13.85
+   shear-free  1.0e-03    135     4  rate diverged      13.85
+   shear-free  1.0e-04     35   inf  rate diverged      13.87
+   shear-free  1.0e-04     35     4  rate diverged      13.87
+   shear-free  1.0e-04    135   inf  rate diverged      13.84
+   shear-free  1.0e-04    135     4  rate diverged      13.84
+   round       1.0e-03     35   inf  rate diverged      13.86
+   round       1.0e-03     35     4  rate diverged      13.87
+   round       1.0e-03    135   inf  rate diverged      13.84
+   round       1.0e-03    135     4  rate diverged      13.84
+   round       1.0e-04     35   inf  rate diverged      13.86
+   round       1.0e-04     35     4  rate diverged      13.86
+   round       1.0e-04    135   inf  rate diverged      13.84
+   round       1.0e-04    135     4  rate diverged      13.84
+   Every run ends with the rate diverging, 13.84 to 13.88 Gyr before closure.
