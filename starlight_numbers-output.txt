@@ -1,12 +1,8 @@
 1. Arrival at xi = 3.9e-14
-   one day of delay per 70.2 Gly; the front crosses Earth's Day-4 cone (3 days) at 211 Gly and the Day-5 cone (4 days) at 281 Gly
-   the whole shell, pi R_c = 1430 Gly at R_c = 31.6 R_H: last flash light 20.4 days after closure
+   one day of delay per 70.2 Gly
    first light reaches Earth (1+z)(3 days + t4) + xi D/c after closure, for light sent t4 into local Day 4:
    the naked-eye sky, z < 1e-3 and D <= 3 million ly: seen on Day 4 unless formed in the last 5.8 minutes of its local Day 4
    stars formed as their Day 4 begins are seen by the end of Earth's Day 4 out to z = 0.31 (comoving distance 4.2 Gly)
-   stars formed as their Day 4 begins are seen by the end of Earth's Day 5 out to z = 0.63 (comoving distance 7.7 Gly)
-   stars formed as their Day 4 begins are seen by the end of Earth's Day 6 out to z = 0.95 (comoving distance 10.7 Gly)
-   stars formed as their Day 4 begins are seen by the end of Earth's Day 7 out to z = 1.27 (comoving distance 13.1 Gly)
    MoM-z14 at 67.3 Gly (ceiling 3.60 H0): first light 47.3 days after closure (6.8 weeks), or 62.7 days (9.0 weeks) if formed at the end of its Day 4
    MoM-z14 at 66.0 Gly (ceiling 3.70 H0): first light 47.3 days after closure (6.8 weeks), or 62.7 days (9.0 weeks) if formed at the end of its Day 4
    MoM-z14 at 64.9 Gly (ceiling 3.79 H0): first light 47.2 days after closure (6.7 weeks), or 62.7 days (9.0 weeks) if formed at the end of its Day 4

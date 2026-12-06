@@ -5,9 +5,8 @@
    distance D a time xi D/c after closure (Equation 9). Light that a star at redshift z sends a time t4 into its own
    local Day 4 reaches Earth (1+z)(3 days + t4) + xi D/c after closure (Section III.D), since the expansion stretches
    the three local days that precede it by (1+z) (Section III.C). The script gives the distance per day of delay at
-   xi = 3.9e-14, where the front crosses Earth's Day-4 and Day-5 past light cones, the arrival from the whole shell at
-   the fiducial radius, the naked-eye sky, the redshift that Earth's sky reaches by the end of each day from Day 4 to
-   Day 7, the first light of MoM-z14 (z = 14.44) at the distances that formation_history.py gives for ceilings of
+   xi = 3.9e-14, the naked-eye sky, the redshift that Earth's sky reaches by the end of Day 4, the first light of
+   MoM-z14 (z = 14.44) at the distances that formation_history.py gives for ceilings of
    3.60 to 3.79 H0, the time by which every observed galaxy appears across 0 < xi <= 1e-9, the lead above which the
    Andromeda galaxy is first seen after Day 4, the stretch of a three-day proper delay at z = 14, and the seen ages
    t_E/(1+z) (Equation 10). The closure-epoch distance equals today's comoving distance to within a part in a million.
@@ -51,7 +50,6 @@ L_PLANCK = 1.616e-35      # m
 RH_GLY = 14.4
 H0 = c / (RH_GLY * 1e9 * LY)
 OM = 0.304
-R_C = 31.6
 T_E = 6000.0              # yr
 XI = 3.9e-14
 ME_C2 = 0.51099895e6      # eV
@@ -85,18 +83,14 @@ def main():
 
     w("1. Arrival at xi = 3.9e-14")
     d_day = DAY_YR / XI / 1e9             # Gly per day of delay
-    w(f"   one day of delay per {d_day:.1f} Gly; the front crosses Earth's Day-4 cone (3 days) at {3 * d_day:.0f} Gly"
-      f" and the Day-5 cone (4 days) at {4 * d_day:.0f} Gly")
-    shell = math.pi * R_C * RH_GLY
-    w(f"   the whole shell, pi R_c = {shell:.0f} Gly at R_c = 31.6 R_H: last flash light {shell / d_day:.1f} days after closure")
+    w(f"   one day of delay per {d_day:.1f} Gly")
     w("   first light reaches Earth (1+z)(3 days + t4) + xi D/c after closure, for light sent t4 into local Day 4:")
     late = (4.0 - XI * 3e6 / DAY_YR) / (1 + 1e-3) - 3.0
     w(f"   the naked-eye sky, z < 1e-3 and D <= 3 million ly: seen on Day 4 unless formed in the last"
       f" {(1 - late) * 24 * 60:.1f} minutes of its local Day 4")
-    for day in (4, 5, 6, 7):
-        z = brentq(lambda x: arrival_days(x, d_comoving_gly(x)) - day, 0.0, 3.0)
-        w(f"   stars formed as their Day 4 begins are seen by the end of Earth's Day {day} out to z = {z:.2f}"
-          f" (comoving distance {d_comoving_gly(z):.1f} Gly)")
+    z = brentq(lambda x: arrival_days(x, d_comoving_gly(x)) - 4, 0.0, 3.0)
+    w(f"   stars formed as their Day 4 begins are seen by the end of Earth's Day 4 out to z = {z:.2f}"
+      f" (comoving distance {d_comoving_gly(z):.1f} Gly)")
     for emax, d in D_MOM:
         first, last = arrival_days(Z_MOM, d), arrival_days(Z_MOM, d, t4=1.0)
         w(f"   MoM-z14 at {d} Gly (ceiling {emax:.2f} H0): first light {first:.1f} days after closure"
