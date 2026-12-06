@@ -1,9 +1,19 @@
 1. Arrival at xi = 3.9e-14
    one day of delay per 70.2 Gly; the front crosses Earth's Day-4 cone (3 days) at 211 Gly and the Day-5 cone (4 days) at 281 Gly
    the whole shell, pi R_c = 1430 Gly at R_c = 31.6 R_H: last flash light 20.4 days after closure
-   a star at 64.9 Gly is made on and seen on Day 4 if it forms within the first 1.81 hours of its local Day 4
-   a star at 66.0 Gly is made on and seen on Day 4 if it forms within the first 1.44 hours of its local Day 4
-   a star at 67.3 Gly is made on and seen on Day 4 if it forms within the first 0.99 hours of its local Day 4
+   first light reaches Earth (1+z)(3 days + t4) + xi D/c after closure, for light sent t4 into local Day 4:
+   the naked-eye sky, z < 1e-3 and D <= 3 million ly: seen on Day 4 unless formed in the last 5.8 minutes of its local Day 4
+   stars formed as their Day 4 begins are seen by the end of Earth's Day 4 out to z = 0.31 (comoving distance 4.2 Gly)
+   stars formed as their Day 4 begins are seen by the end of Earth's Day 5 out to z = 0.63 (comoving distance 7.7 Gly)
+   stars formed as their Day 4 begins are seen by the end of Earth's Day 6 out to z = 0.95 (comoving distance 10.7 Gly)
+   stars formed as their Day 4 begins are seen by the end of Earth's Day 7 out to z = 1.27 (comoving distance 13.1 Gly)
+   MoM-z14 at 67.3 Gly (ceiling 3.60 H0): first light 47.3 days after closure (6.8 weeks), or 62.7 days (9.0 weeks) if formed at the end of its Day 4
+   MoM-z14 at 66.0 Gly (ceiling 3.70 H0): first light 47.3 days after closure (6.8 weeks), or 62.7 days (9.0 weeks) if formed at the end of its Day 4
+   MoM-z14 at 64.9 Gly (ceiling 3.79 H0): first light 47.2 days after closure (6.7 weeks), or 62.7 days (9.0 weeks) if formed at the end of its Day 4
+   xi = 1.0e-09: every observed galaxy is in Earth's sky 67.43 yr after closure; the front's lag xi D/c at 67.3 Gly is 67.3 yr, 1.12 percent of t_E
+   xi = 9.0e-10: every observed galaxy is in Earth's sky 60.70 yr after closure; the front's lag xi D/c at 67.3 Gly is 60.6 yr, 1.01 percent of t_E
+   xi = 1.5e-11: every observed galaxy is in Earth's sky 1.14 yr after closure; the front's lag xi D/c at 67.3 Gly is 1.0 yr, 0.02 percent of t_E
+   the Andromeda galaxy (3 million ly), formed as its Day 4 begins, is first seen after Day 4 above xi = 9.13e-10
    a fixed proper delay of 3 days at z = 14 arrives stretched to 45 days (6.4 weeks)
    seen ages t_E/(1+z): z = 1 3000 yr, z = 9 600 yr, z = 0.05 5714 yr
 
@@ -20,3 +30,6 @@
    galaxy at s = 1 Gly, interaction point at z = 0.1 (r = 1.41 Gly): threshold 50872 TeV
    a single galaxy at s = 1 million ly, 10 eV ultraviolet light: threshold 9 TeV
    1 TeV = 1.60e-07 J; 1 eV = 1.60e-19 J
+
+5. The optical depth of a close passage
+   a galaxy emitting 1e+37 W in 10 eV photons: 19 photons per cubic meter at 1 million ly; over that path at the peak cross-section 1.73e-29 m^2 the optical depth is at most 3.0e-06

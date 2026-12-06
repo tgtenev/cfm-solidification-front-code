@@ -45,7 +45,7 @@ T_E = 6000 * YR                  # Earth's age since closure [s]
 D_OBS = 46e9 / 14.4e9            # comoving radius of the observable universe [R_H]
 D_LAST = 6000 / 14.4e9           # the front 6,000 ly from Earth [R_H]
 TOL = 1e-5                       # isotropy tolerance
-CAPS = (4.7, 135.0)              # ceilings H_max/H0
+CAPS = (3.6, 100.0)              # ceilings H_max/H0: the lowest sharp ceiling the data allow, and the paper's 100 H0
 F_ASYM = 0.5                     # net share of the face tractions
 
 

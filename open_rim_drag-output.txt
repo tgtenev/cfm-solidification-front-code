@@ -1,22 +1,22 @@
 (I) The cap pushes the fluid aside: slip W = H R, v = c/2, f = 0.5, l/delta = 1, tau_M = 3e9 s
-   E_max = 4.7:  epoch                                 fabric age (yr)  W/c     Gamma     Gamma/tolerance
-      front at the edge of the observable universe      497.4   12.31      12.3   1.23e+06
+   E_max = 3.6:  epoch                                 fabric age (yr)  W/c     Gamma     Gamma/tolerance
+      front at the edge of the observable universe        593   11.24      11.2   1.12e+06
+      z = 3                                              1500   28.44      28.4   2.84e+06
+      z = 1                                              3000   27.94      27.9   2.79e+06
+      z = 0.1                                            5455   30.14      30.1   3.01e+06
+      front 6,000 ly from Earth                          6000   31.60      31.6   3.16e+06
+   E_max = 100.0:  epoch                                 fabric age (yr)  W/c     Gamma     Gamma/tolerance
+      front at the edge of the observable universe       69.1   36.39      26.5   2.65e+06
       z = 3                                              1500   35.46      35.5   3.55e+06
       z = 1                                              3000   27.94      27.9   2.79e+06
       z = 0.1                                            5455   30.14      30.1   3.01e+06
       front 6,000 ly from Earth                          6000   31.60      31.6   3.16e+06
-   E_max = 135.0:  epoch                                 fabric age (yr)  W/c     Gamma     Gamma/tolerance
-      front at the edge of the observable universe      57.21   40.68      24.5   2.45e+06
-      z = 3                                              1500   35.46      35.5   3.55e+06
-      z = 1                                              3000   27.94      27.9   2.79e+06
-      z = 0.1                                            5455   30.14      30.1   3.01e+06
-      front 6,000 ly from Earth                          6000   31.60      31.6   3.16e+06
-   The strain exceeds the tolerance by a factor of 1.2e+06 to 3.5e+06.
+   The strain exceeds the tolerance by a factor of 1.1e+06 to 3.5e+06.
 
 (T) The fluid passes through the plate: the draw W = 3 rho_0 H/rho_f, largest at the ceiling
-   E_max = 4.7: Gamma < 1e-5 needs rho_f/(rho_0/L) >= 1.67e-55 (v = c/2), 8.36e-55 (v = 0.1c); the density ceiling allows it if and only if tau_M <= 3.22e+11 s
-      for example tau_M = 3.5e+05 s: Gamma >= 6 f H_max tau_M = 1.09e-11; rho_f must lie within a factor 9.21e+05 of its ceiling
-      for example tau_M = 3.0e+09 s: Gamma >= 6 f H_max tau_M = 9.31e-08; rho_f must lie within a factor 107 of its ceiling
-   E_max = 135.0: Gamma < 1e-5 needs rho_f/(rho_0/L) >= 4.80e-54 (v = c/2), 2.40e-53 (v = 0.1c); the density ceiling allows it if and only if tau_M <= 1.12e+10 s
-      for example tau_M = 3.5e+05 s: Gamma >= 6 f H_max tau_M = 3.12e-10; rho_f must lie within a factor 3.21e+04 of its ceiling
-      for example tau_M = 3.0e+09 s: Gamma >= 6 f H_max tau_M = 2.67e-06; rho_f must lie within a factor 3.74 of its ceiling
+   E_max = 3.6: Gamma < 1e-5 needs rho_f/(rho_0/L) >= 1.28e-55 (v = c/2), 6.41e-55 (v = 0.1c); the density ceiling allows it if and only if tau_M <= 4.21e+11 s
+      for example tau_M = 3.5e+05 s: Gamma >= 6 f H_max tau_M = 8.32e-12; rho_f must lie within a factor 1.2e+06 of its ceiling
+      for example tau_M = 3.0e+09 s: Gamma >= 6 f H_max tau_M = 7.13e-08; rho_f must lie within a factor 140 of its ceiling
+   E_max = 100.0: Gamma < 1e-5 needs rho_f/(rho_0/L) >= 3.56e-54 (v = c/2), 1.78e-53 (v = 0.1c); the density ceiling allows it if and only if tau_M <= 1.51e+10 s
+      for example tau_M = 3.5e+05 s: Gamma >= 6 f H_max tau_M = 2.31e-10; rho_f must lie within a factor 4.33e+04 of its ceiling
+      for example tau_M = 3.0e+09 s: Gamma >= 6 f H_max tau_M = 1.98e-06; rho_f must lie within a factor 5.05 of its ceiling
